@@ -1,5 +1,7 @@
-# DataScraping
-Official data scraping.Fetch data at fixed times every month and every day.
-Based on official data, historical data from the previous month is updated on the 2nd of each month. According to official data, daily data is updated from 11 AM to 11 PM every 10 or 15 minutes.
-基于中国体育彩票官方发布的数据采集。
-官方地址www.lottery.gov.cn
+官方数据抓取。
+每月和每天在固定时间获取数据。 
+根据官方数据，上个月的历史数据会在每月2日更新。
+根据官方数据，每日数据在上午11点至晚上11点之间每10或15分钟更新一次。 
+基于中国体育彩票官方发布的数据采集。 
+官方地址 www.lottery.gov.cn
+本数据抓取用于足球比赛的研究及讨论。
